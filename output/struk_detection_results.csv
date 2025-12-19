@@ -1,0 +1,51 @@
+path,label,num_glyphs,duplication_rate,dup_count,pred,pred_label
+./dataset\asli\qris\20251030072135000291-1762508771924.jpg,asli,410,0.3853658536585366,158,1,palsu
+./dataset\asli\topup\20251030170455810937-1762508761609.jpg,asli,280,0.4,112,1,palsu
+./dataset\asli\transfer\20251104031124000850-1762508798378.jpg,asli,278,0.5971223021582733,166,1,palsu
+./dataset\palsu\qris\BNIReceipt-1.png,palsu,430,0.3744186046511628,161,1,palsu
+./dataset\palsu\qris\BNIReceipt-10.png,palsu,426,0.36384976525821594,155,1,palsu
+./dataset\palsu\qris\BNIReceipt-11.png,palsu,427,0.3981264637002342,170,1,palsu
+./dataset\palsu\qris\BNIReceipt-12.png,palsu,472,0.3516949152542373,166,1,palsu
+./dataset\palsu\qris\BNIReceipt-13.png,palsu,463,0.3347732181425486,155,1,palsu
+./dataset\palsu\qris\BNIReceipt-14.png,palsu,461,0.31453362255965295,145,1,palsu
+./dataset\palsu\qris\BNIReceipt-15.png,palsu,203,0.5024630541871922,102,1,palsu
+./dataset\palsu\qris\BNIReceipt-16.png,palsu,434,0.39400921658986177,171,1,palsu
+./dataset\palsu\qris\BNIReceipt-17.png,palsu,465,0.27956989247311825,130,1,palsu
+./dataset\palsu\qris\BNIReceipt-18.png,palsu,423,0.40189125295508277,170,1,palsu
+./dataset\palsu\qris\BNIReceipt-19.png,palsu,214,0.5700934579439252,122,1,palsu
+./dataset\palsu\qris\BNIReceipt-2.png,palsu,428,0.38317757009345793,164,1,palsu
+./dataset\palsu\qris\BNIReceipt-20.png,palsu,206,0.5728155339805825,118,1,palsu
+./dataset\palsu\qris\BNIReceipt-21.png,palsu,467,0.33832976445396146,158,1,palsu
+./dataset\palsu\qris\BNIReceipt-22.png,palsu,463,0.2613390928725702,121,1,palsu
+./dataset\palsu\qris\BNIReceipt-23.png,palsu,434,0.3663594470046083,159,1,palsu
+./dataset\palsu\qris\BNIReceipt-24.png,palsu,472,0.4025423728813559,190,1,palsu
+./dataset\palsu\qris\BNIReceipt-25.png,palsu,467,0.39186295503211993,183,1,palsu
+./dataset\palsu\qris\BNIReceipt-26.png,palsu,606,0.41089108910891087,249,1,palsu
+./dataset\palsu\qris\BNIReceipt-27.png,palsu,431,0.35962877030162416,155,1,palsu
+./dataset\palsu\qris\BNIReceipt-28.png,palsu,427,0.351288056206089,150,1,palsu
+./dataset\palsu\qris\BNIReceipt-29.png,palsu,472,0.3877118644067797,183,1,palsu
+./dataset\palsu\qris\BNIReceipt-3.png,palsu,433,0.371824480369515,161,1,palsu
+./dataset\palsu\qris\BNIReceipt-30.png,palsu,208,0.5625,117,1,palsu
+./dataset\palsu\qris\BNIReceipt-31.png,palsu,214,0.5093457943925234,109,1,palsu
+./dataset\palsu\qris\BNIReceipt-4.png,palsu,432,0.39351851851851855,170,1,palsu
+./dataset\palsu\qris\BNIReceipt-5.png,palsu,432,0.40046296296296297,173,1,palsu
+./dataset\palsu\qris\BNIReceipt-6.png,palsu,457,0.36980306345733044,169,1,palsu
+./dataset\palsu\qris\BNIReceipt-7.png,palsu,467,0.3169164882226981,148,1,palsu
+./dataset\palsu\qris\BNIReceipt-8.png,palsu,811,0.44636251541307026,362,1,palsu
+./dataset\palsu\qris\BNIReceipt-9.png,palsu,559,0.39892665474060823,223,1,palsu
+./dataset\palsu\qris\BNIReceipt.png,palsu,430,0.41627906976744183,179,1,palsu
+./dataset\palsu\qris\BNIReceiptTemplate.png,palsu,365,0.4328767123287671,158,1,palsu
+./dataset\palsu\qris\Group 1.png,palsu,404,0.38613861386138615,156,1,palsu
+./dataset\palsu\qris\Group 10.png,palsu,411,0.3819951338199513,157,1,palsu
+./dataset\palsu\qris\Group 11.png,palsu,456,0.46710526315789475,213,1,palsu
+./dataset\palsu\qris\Group 12.png,palsu,441,0.4013605442176871,177,1,palsu
+./dataset\palsu\qris\Group 15.png,palsu,431,0.42691415313225056,184,1,palsu
+./dataset\palsu\qris\Group 16.png,palsu,407,0.3906633906633907,159,1,palsu
+./dataset\palsu\qris\Group 17.png,palsu,438,0.4703196347031963,206,1,palsu
+./dataset\palsu\qris\Group 5.png,palsu,458,0.4606986899563319,211,1,palsu
+./dataset\palsu\qris\Group 6.png,palsu,453,0.4613686534216336,209,1,palsu
+./dataset\palsu\qris\Group 7.png,palsu,434,0.41935483870967744,182,1,palsu
+./dataset\palsu\qris\Group 8.png,palsu,434,0.4216589861751152,183,1,palsu
+./dataset\palsu\qris\IMG-20251107-WA0122.jpg,palsu,464,0.48060344827586204,223,1,palsu
+./dataset\palsu\topup\Group 3.png,palsu,287,0.3344947735191638,96,1,palsu
+./dataset\palsu\transfer\Group 2.png,palsu,279,0.5806451612903226,162,1,palsu
